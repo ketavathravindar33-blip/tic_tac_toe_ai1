@@ -100,7 +100,7 @@ async function humanMove(index) {
 
         // Send board to Python backend
         const response = await fetch(
-            "http://127.0.0.1:5000/api/move",
+            "https://tic-tac-toe-ai-backend.onrender.com/api/move",
             {
                 method: "POST",
 
